@@ -6,17 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/modpack/virtualyellow">
+  <a href="https://modrinth.com/modpack/v-yellow">
     <img src="https://img.shields.io/badge/Download-Modrinth-589632?style=for-the-badge&logo=modrinth" alt="Download on Modrinth">
   </a>
 </p>
 
 ---
-
-#### ⚖️ Legal Disclaimer
-*NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.* This modpack is distributed under the **CC-BY-4.0** (or ARR) license. All included mods belong to their respective authors.
-
-#### 🔗 Links
-- [Report an Issue](https://github.com/Yel0w08/Virtual-Yellow-modpack/issues)
-- [Official Wiki](https://github.com/Yel0w08/Virtual-Yellow-modpack/wiki)
-- [Support & Contact](mailto:PikminTea@proton.me)
+<p align="center">
+  <a href="https://github.com/Yel0w08/Virtual-Yellow-modpack/issues">Report an Issue</a> -
+  <a href="https://github.com/Yel0w08/Virtual-Yellow-modpack/wiki">Official Wiki</a> -
+  <a href="mailto:PikminTea@proton.me">Support & Contact</a>
+</p>
