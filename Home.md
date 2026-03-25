@@ -1,4 +1,3 @@
-Welcome to the Virtual-Yellow-modpack wiki!
 
 # Virtual-Yellow
 > **Elevating the Vanilla experience through performance and precision.**
