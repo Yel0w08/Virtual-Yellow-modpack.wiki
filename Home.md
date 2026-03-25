@@ -24,7 +24,6 @@ Whether you are playing on a high-end rig or a budget laptop, Virtual-Yellow ens
 If you have questions or need assistance, feel free to reach out:
 
 * **Email:** [PikminTea@proton.me](mailto:PikminTea@proton.me)
-* **Professional:** [contact@yel0w.fr](mailto:contact@yel0w.fr)
 
 ---
 *This modpack is not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.*
