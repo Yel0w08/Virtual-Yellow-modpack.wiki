@@ -6,5 +6,11 @@ _You can activate the controler suppor in 2 clicks._
 2. When you are on the Modpack content page sherch for "Controlify" and check the little check. (look at the screenshot)
 <img width="1183" height="890" alt="image" src="https://github.com/user-attachments/assets/03a43ff5-fe97-4439-91b7-6b1896462578" />
 
+###  **If you are using Prismlauncher:** 
+_Will probabely Work Also with multimc, ect, forks_
+
+1. You should know?
+ok just click on the mdoapck --> Modify --> Mods --> sherch Controlify --> check controlify.
+I will probabely do a guide if you need 
 
 
