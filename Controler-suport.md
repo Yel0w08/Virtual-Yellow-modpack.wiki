@@ -1,3 +1,5 @@
+# Controler Support is disabeld by default ! 
+**how to enable it ?**
 ###  **If you are using modrinth :** 
 _You can activate the controler suppor in 2 clicks._
 1. To activate controler suport, you need to click on the Content Button on the modpack. 
